@@ -27,6 +27,7 @@ ax = employee_results.plot.bar(
     x="last_name",
     y="revenue",
     title="Revenue per Employee",
+    color="skyblue",
     legend=False,
 )
 ax.set_xlabel("Employee")

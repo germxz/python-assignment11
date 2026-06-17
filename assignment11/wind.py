@@ -10,7 +10,7 @@ print(df.head(10))
 print("\nLast 10 rows:")
 print(df.tail(10))
 
-# Clean: 'strength' comes as strings like '0-1', '6+' — strip non-numeric
+# Clean: 'strength' comes as strings like '0-1', '6+' —  strip non-numeric
 # characters with a regex, then convert the result to float.
 df["strength"] = df["strength"].str.replace(r"[^0-9.]", "", regex=True)
 df["strength"] = df["strength"].astype(float)
